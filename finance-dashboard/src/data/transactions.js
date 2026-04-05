@@ -1,0 +1,45 @@
+export const transactions = [
+  { id: 1, date: "2026-04-01", description: "Salary", amount: 85000, category: "Income", type: "income" },
+  { id: 2, date: "2026-04-02", description: "Amazon Shopping", amount: -3200, category: "Shopping", type: "expense" },
+  { id: 3, date: "2026-04-03", description: "Netflix", amount: -649, category: "Entertainment", type: "expense" },
+  { id: 4, date: "2026-04-03", description: "Swiggy", amount: -850, category: "Food", type: "expense" },
+  { id: 5, date: "2026-04-04", description: "Electricity Bill", amount: -1800, category: "Utilities", type: "expense" },
+  { id: 6, date: "2026-04-05", description: "Freelance Payment", amount: 12000, category: "Income", type: "income" },
+  { id: 7, date: "2026-03-28", description: "Gym Membership", amount: -2500, category: "Health", type: "expense" },
+  { id: 8, date: "2026-03-27", description: "Petrol", amount: -2200, category: "Transport", type: "expense" },
+  { id: 9, date: "2026-03-25", description: "Salary", amount: 85000, category: "Income", type: "income" },
+  { id: 10, date: "2026-03-24", description: "Zomato", amount: -1100, category: "Food", type: "expense" },
+  { id: 11, date: "2026-03-22", description: "Mobile Bill", amount: -699, category: "Utilities", type: "expense" },
+  { id: 12, date: "2026-03-20", description: "Movie Tickets", amount: -560, category: "Entertainment", type: "expense" },
+  { id: 13, date: "2026-03-18", description: "Grocery", amount: -3500, category: "Food", type: "expense" },
+  { id: 14, date: "2026-03-15", description: "Consulting Fee", amount: 18000, category: "Income", type: "income" },
+  { id: 15, date: "2026-03-10", description: "Insurance Premium", amount: -5000, category: "Health", type: "expense" },
+  { id: 16, date: "2026-02-28", description: "Salary", amount: 85000, category: "Income", type: "income" },
+  { id: 17, date: "2026-02-25", description: "Rent", amount: -18000, category: "Housing", type: "expense" },
+  { id: 18, date: "2026-02-20", description: "Online Course", amount: -4999, category: "Education", type: "expense" },
+  { id: 19, date: "2026-02-15", description: "Freelance Payment", amount: 9000, category: "Income", type: "income" },
+  { id: 20, date: "2026-02-10", description: "Clothes Shopping", amount: -5600, category: "Shopping", type: "expense" },
+  { id: 21, date: "2026-01-31", description: "Salary", amount: 85000, category: "Income", type: "income" },
+  { id: 22, date: "2026-01-25", description: "Rent", amount: -18000, category: "Housing", type: "expense" },
+  { id: 23, date: "2026-01-20", description: "Medical Bills", amount: -3200, category: "Health", type: "expense" },
+  { id: 24, date: "2026-01-15", description: "Dividend Income", amount: 6500, category: "Income", type: "income" },
+  { id: 25, date: "2026-01-08", description: "Electronics", amount: -12000, category: "Shopping", type: "expense" },
+];
+
+export const monthlyData = [
+  { month: "Jan", income: 91500, expenses: 33200, balance: 58300 },
+  { month: "Feb", income: 94000, expenses: 28599, balance: 65401 },
+  { month: "Mar", income: 103000, expenses: 15559, balance: 87441 },
+  { month: "Apr", income: 97000, expenses: 6499, balance: 90501 },
+];
+
+export const categoryData = [
+  { category: "Food", amount: 5450, color: "#f59e0b" },
+  { category: "Shopping", amount: 20800, color: "#3b82f6" },
+  { category: "Housing", amount: 36000, color: "#8b5cf6" },
+  { category: "Health", amount: 10700, color: "#10b981" },
+  { category: "Entertainment", amount: 1209, color: "#ef4444" },
+  { category: "Utilities", amount: 2499, color: "#6366f1" },
+  { category: "Transport", amount: 2200, color: "#f97316" },
+  { category: "Education", amount: 4999, color: "#14b8a6" },
+];
